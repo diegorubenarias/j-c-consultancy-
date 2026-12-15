@@ -28,3 +28,8 @@ a {
 ul {
   list-style: none;
 }
+
+app-about, app-services, app-contact {
+  display: block;
+  scroll-margin-top: 80px;
+}
