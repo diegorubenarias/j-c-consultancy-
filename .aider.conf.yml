@@ -1,3 +1,4 @@
 read:
   - CONVENTIONS.md
 auto-commits: true
+edit-format: whole
