@@ -192,4 +192,24 @@ class AppAbout extends HTMLElement {
               <div class="segments-title">Segmentos que atendemos</div>
               <div class="segments-grid">
                 <span class="segment-badge">
-                  <svg viewBox="0 0 24
+                  <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  Empresas y PyMEs
+                </span>
+                <span class="segment-badge">
+                  <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  Profesionales
+                </span>
+                <span class="segment-badge">
+                  <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  Emprendedores
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+}
+
+customElements.define('app-about', AppAbout);
