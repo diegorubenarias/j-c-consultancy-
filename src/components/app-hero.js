@@ -6,6 +6,7 @@ class AppHero extends HTMLElement {
 
   connectedCallback() {
     this.render();
+    this.setupListeners();
   }
 
   render() {
@@ -213,6 +214,22 @@ class AppHero extends HTMLElement {
         </div>
       </div>
     `;
+  }
+
+  setupListeners() {
+    this.shadowRoot.addEventListener('click', (e) => {
+      const link = e.target.closest('a');
+      if (!link) return;
+
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
   }
 }
 
