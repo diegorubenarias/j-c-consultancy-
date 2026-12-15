@@ -193,15 +193,15 @@ class AppAbout extends HTMLElement {
               <div class="segments-grid">
                 <span class="segment-badge">
                   <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                  Empresas y PyMEs
+                  PyMEs comerciales e industriales
                 </span>
                 <span class="segment-badge">
                   <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                  Profesionales
+                  Empresas y productores del sector Agro
                 </span>
                 <span class="segment-badge">
                   <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                  Emprendedores
+                  Profesionales independientes
                 </span>
               </div>
             </div>
