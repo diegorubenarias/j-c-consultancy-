@@ -1,0 +1,36 @@
+:root {
+  /* --- Paleta Principal: Azul Marino Profundo (Confianza y Respaldo) --- */
+  --color-primary-900: #0A192F; /* Azul noche profundo (Fondos Hero / Footer) */
+  --color-primary-800: #112240; /* Azul marino institucional (Tarjetas oscuras / Navbar) */
+  --color-primary-700: #1D3557; /* Azul corporativo medio (Hover / Bordes activos) */
+
+  /* --- Acento Ejecutivo: Dorado Sutil / Bronce (Prestigio y Valor) --- */
+  --color-accent-500: #C5A059;  /* Dorado ejecutivo principal (Botones CTA / Detalles) */
+  --color-accent-600: #A8843E;  /* Dorado bronce (Estado Hover de botones) */
+  --color-accent-100: #F7F2E7;  /* Crema dorado muy suave (Fondos de etiquetas/badges) */
+
+  /* --- Neutros: Gris Pizarra y Fondos Limpios --- */
+  --color-bg-light: #F8FAFC;    /* Blanco humo / Alabastro (Fondo principal limpio) */
+  --color-bg-white: #FFFFFF;    /* Blanco puro (Superficie de tarjetas) */
+  --color-slate-900: #0F172A;   /* Gris pizarra casi negro (Títulos principales) */
+  --color-slate-700: #334155;   /* Gris pizarra oscuro (Texto de lectura) */
+  --color-slate-500: #64748B;   /* Gris pizarra medio (Subtítulos / Metadatos) */
+  --color-border: #E2E8F0;      /* Gris claro sutil (Líneas divisorias y bordes) */
+
+  /* --- Estados y Feedback --- */
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1EBE5D;
+
+  /* --- Tipografía --- */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* --- Espaciado y Geometría --- */
+  --container-max: 1200px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-card: 0 4px 20px -2px rgba(10, 25, 47, 0.06);
+  --shadow-card-hover: 0 12px 28px -4px rgba(10, 25, 47, 0.12);
+  --transition-base: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
