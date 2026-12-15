@@ -190,4 +190,40 @@ class AppNavbar extends HTMLElement {
         <div class="mobile-menu">
           <a href="#inicio">Inicio</a>
           <a href="#nosotros">Quiénes Somos</a>
-          <a href="#servicios">
+          <a href="#servicios">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    `;
+  }
+
+  setupListeners() {
+    const menuToggle = this.shadowRoot.querySelector('.menu-toggle');
+    const mobileMenu = this.shadowRoot.querySelector('.mobile-menu');
+
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('open');
+      });
+    }
+
+    this.shadowRoot.addEventListener('click', (e) => {
+      const link = e.target.closest('a');
+      if (!link) return;
+
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+        if (mobileMenu) {
+          mobileMenu.classList.remove('open');
+        }
+      }
+    });
+  }
+}
+
+customElements.get('app-navbar') || customElements.define('app-navbar', AppNavbar);
