@@ -32,7 +32,7 @@ class AppContact extends HTMLElement {
       objectData['from_name'] = 'Portal Web Consultora J&C';
 
       try {
-        const response = await fetch('https://https://web3forms.com', {
+        const response = await fetch('https://web3forms.com', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
