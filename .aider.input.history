@@ -200,3 +200,9 @@
 +Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
 +1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
 +2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:49:42.072988
++Reescribe src/components/app-services.js (<app-services>) por completo asegurándote de no truncar el archivo. Para que el código sea compacto, limpio y no exceda el límite de salida, define los 5 servicios financieros, los 4 servicios tecnológicos (Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT) y los 3 pasos del método de trabajo en arrays de objetos JavaScript dentro del componente y renderízalos con .map() dentro de shadowRoot.innerHTML. Incluye CSS responsivo usando variables.css y el banner CTA hacia #contacto.
+
+# 2026-12-16 15:49:42.074032
++Reescribe src/components/app-services.js (<app-services>) por completo asegurándote de no truncar el archivo. Para que el código sea compacto, limpio y no exceda el límite de salida, define los 5 servicios financieros, los 4 servicios tecnológicos (Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT) y los 3 pasos del método de trabajo en arrays de objetos JavaScript dentro del componente y renderízalos con .map() dentro de shadowRoot.innerHTML. Incluye CSS responsivo usando variables.css y el banner CTA hacia #contacto.
