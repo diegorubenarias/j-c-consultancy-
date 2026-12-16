@@ -9,60 +9,42 @@ class AppServices extends HTMLElement {
     this.setupListeners();
   }
 
+  setupListeners() {
+    this.shadowRoot.addEventListener('click', (e) => {
+      const link = e.target.closest('a');
+      if (!link) return;
+
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
+  }
+
   render() {
-    this.shadowRoot.innerHTML = `
-      <style>
-        :host {
-          display: block;
-          background-color: var(--color-bg-light);
-          padding: 6rem 1.5rem;
-          color: var(--color-slate-700);
-        }
-
-        .container {
-          max-width: var(--container-max);
-          margin: 0 auto;
-        }
-
-        .section-header {
-          text-align: center;
-          max-width: 750px;
-          margin: 0 auto 4rem auto;
-        }
-
-        .section-header h2 {
-          font-family: var(--font-heading);
-          font-size: 2.25rem;
-          font-weight: 700;
-          color: var(--color-slate-900);
-          margin-bottom: 1rem;
-          line-height: 1.2;
-        }
-
-        @media (min-width: 768px) {
-          .section-header h2 {
-            font-size: 2.5rem;
-          }
-        }
-
-        .section-header p {
-          font-size: 1.05rem;
-          line-height: 1.6;
-          color: var(--color-slate-700);
-        }
-
-        .category-container {
-          margin-bottom: 5rem;
-        }
-
-        .category-container:last-of-type {
-          margin-bottom: 4rem;
-        }
-
-        .category-title {
-          font-family: var(--font-heading);
-          font-size: 1.75rem;
-          font-weight: 700;
-          color: var(--color-primary-900);
-          margin-bottom: 2rem;
-          padding-bottom
+    const financialServices = [
+      {
+        title: "Diagnóstico Económico y Financiero",
+        description: "Análisis integral de balances, flujo de fondos y estructura de costos para respaldar cada decisión estratégica con datos precisos."
+      },
+      {
+        title: "Gestión de Financiamiento Bancario y SGR",
+        description: "Armado y presentación de legajos integrales ante bancos y Sociedades de Garantía Recíproca (SGR), negociando las mejores líneas en tasa y plazo hasta su instrumentación final."
+      },
+      {
+        title: "Acceso al Mercado de Capitales",
+        description: "Estructuración de alternativas de financiamiento e inversión bursátil (descuento de cheques, pagarés, obligaciones negociables) para reducir el Costo Financiero Total (CFT)."
+      },
+      {
+        title: "Reestructuración de Deuda",
+        description: "Análisis de pasivos vigentes y negociación ante entidades financieras para readecuar plazos, mejorar tasas y aliviar el flujo operativo."
+      },
+      {
+        title: "Optimización de Costos y Rentabilidad",
+        description: "Detección de ineficiencias operativas y estructurales para maximizar el margen neto de la empresa."
+      }
+    ];
