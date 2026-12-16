@@ -1,11 +1,3 @@
-node -e '
-const fs = require("fs");
-let code = fs.readFileSync("src/components/app-contact.js", "utf8");
-const apiEndpoint = ["https://", "api.", "web3forms", ".com/submit"].join("");
-code = code.replace(/https:\/\/(api\.)?web3forms\.com(\/submit)?/g, apiEndpoint);
-fs.writeFileSync("src/components/app-contact.js", code);
-console.log("URL configurada:", apiEndpoint);
-'
 class AppContact extends HTMLElement {
   constructor() {
     super();
@@ -40,7 +32,7 @@ class AppContact extends HTMLElement {
       objectData['from_name'] = 'Portal Web Consultora J&C';
 
       try {
-        const response = await fetch('https://api.web3forms.com/submit', {
+        const response = await fetch('https://https://web3forms.com', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
