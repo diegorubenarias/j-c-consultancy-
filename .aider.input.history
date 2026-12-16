@@ -132,3 +132,71 @@
 +Soluciona la navegación entre secciones con Shadow DOM:
 +1. En index.html, asegúrate de que las etiquetas de los componentes tengan los atributos id explícitos: <app-hero id='inicio'></app-hero>, <app-about id='nosotros'></app-about>, <app-services id='servicios'></app-services> y <app-contact id='contacto'></app-contact>.
 +2. En src/components/app-navbar.js, src/components/app-hero.js y src/components/app-footer.js, intercepta los clics en enlaces internos (href que empiezan con '#') usando e.preventDefault(), busca el elemento destino en el documento principal con document.querySelector(href) y haz scroll suave con target.scrollIntoView({ behavior: 'smooth' }). Además, cierra el menú móvil si está abierto en app-navbar.js.
+
+# 2026-12-16 15:07:39.633937
++Actualiza src/components/app-services.js (<app-services>) con Shadow DOM usando variables.css y las secciones '3. Nuestros Servicios' y '4. Nuestro Método de Trabajo' de docs/contenido-word.md:
++1. Divide los servicios en dos bloques visuales bien marcados con encabezados de categoría elegantes (con acento dorado --color-accent-500 y azul marino --color-primary-900):
++   - Bloque 1: 'Asesoramiento Económico y Financiero' (grilla responsiva con las 5 tarjetas financieras e íconos SVG minimalistas).
++   - Bloque 2: 'Tecnología, Software y Seguridad Informática' (grilla responsiva con las 4 tarjetas tecnológicas: Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT, cada una con íconos SVG técnicos).
++2. Debajo de ambas categorías, incluye el bloque '¿Cómo trabajamos?' con los 3 pasos numerados (01, 02, 03) en tarjetas limpias sobre fondo contraste suave, seguido por el banner CTA oscuro hacia #contacto (con scroll suave hacia document.querySelector('#contacto')).
+
+# 2026-12-16 15:07:39.656553
++Actualiza src/components/app-services.js (<app-services>) con Shadow DOM usando variables.css y las secciones '3. Nuestros Servicios' y '4. Nuestro Método de Trabajo' de docs/contenido-word.md:
++1. Divide los servicios en dos bloques visuales bien marcados con encabezados de categoría elegantes (con acento dorado --color-accent-500 y azul marino --color-primary-900):
++   - Bloque 1: 'Asesoramiento Económico y Financiero' (grilla responsiva con las 5 tarjetas financieras e íconos SVG minimalistas).
++   - Bloque 2: 'Tecnología, Software y Seguridad Informática' (grilla responsiva con las 4 tarjetas tecnológicas: Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT, cada una con íconos SVG técnicos).
++2. Debajo de ambas categorías, incluye el bloque '¿Cómo trabajamos?' con los 3 pasos numerados (01, 02, 03) en tarjetas limpias sobre fondo contraste suave, seguido por el banner CTA oscuro hacia #contacto (con scroll suave hacia document.querySelector('#contacto')).
+
+# 2026-12-16 15:11:36.851726
++Actualiza src/components/app-services.js (<app-services>) con Shadow DOM usando variables.css y las secciones '3. Nuestros Servicios' y '4. Nuestro Método de Trabajo' de docs/contenido-word.md:
++1. Divide los servicios en dos bloques visuales bien marcados con encabezados de categoría elegantes (con acento dorado --color-accent-500 y azul marino --color-primary-900):
++   - Bloque 1: 'Asesoramiento Económico y Financiero' (grilla responsiva con las 5 tarjetas financieras e íconos SVG minimalistas).
++   - Bloque 2: 'Tecnología, Software y Seguridad Informática' (grilla responsiva con las 4 tarjetas tecnológicas: Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT, cada una con íconos SVG técnicos).
++2. Debajo de ambas categorías, incluye el bloque '¿Cómo trabajamos?' con los 3 pasos numerados (01, 02, 03) en tarjetas limpias sobre fondo contraste suave, seguido por el banner CTA oscuro hacia #contacto (con scroll suave hacia document.querySelector('#contacto')).
+
+# 2026-12-16 15:11:36.851893
++Actualiza src/components/app-services.js (<app-services>) con Shadow DOM usando variables.css y las secciones '3. Nuestros Servicios' y '4. Nuestro Método de Trabajo' de docs/contenido-word.md:
++1. Divide los servicios en dos bloques visuales bien marcados con encabezados de categoría elegantes (con acento dorado --color-accent-500 y azul marino --color-primary-900):
++   - Bloque 1: 'Asesoramiento Económico y Financiero' (grilla responsiva con las 5 tarjetas financieras e íconos SVG minimalistas).
++   - Bloque 2: 'Tecnología, Software y Seguridad Informática' (grilla responsiva con las 4 tarjetas tecnológicas: Desarrollo a Medida, Auditoría de Sistemas, Ciberseguridad y Consultoría IT, cada una con íconos SVG técnicos).
++2. Debajo de ambas categorías, incluye el bloque '¿Cómo trabajamos?' con los 3 pasos numerados (01, 02, 03) en tarjetas limpias sobre fondo contraste suave, seguido por el banner CTA oscuro hacia #contacto (con scroll suave hacia document.querySelector('#contacto')).
+
+# 2026-12-16 15:12:15.821866
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:12:15.822060
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:13:09.495041
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:13:09.495191
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:13:23.155083
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:13:23.155376
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:47:26.606948
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
+
+# 2026-12-16 15:47:26.609253
++Crea el Web Component src/components/app-faq.js (<app-faq>) con Shadow DOM usando variables.css y las 5 preguntas de la sección '5. Preguntas Frecuentes (FAQ)' de docs/contenido-word.md:
++1. Diseña un acordeón ejecutivo limpio y accesible (usando <details> y <summary> estilizados o botones con aria-expanded) donde al hacer clic en cada pregunta se despliega la respuesta suavemente y rota un ícono '+' o flecha en dorado (--color-accent-500).
++2. Importa src/components/app-faq.js en src/main.js y coloca <app-faq id='faq'></app-faq> en index.html justo entre <app-services> y <app-contact>.
