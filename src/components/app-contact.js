@@ -278,4 +278,83 @@ class AppContact extends HTMLElement {
 
         .success-message p {
           font-family: var(--font-body);
-          color: var(--color-slate-600
+          color: var(--color-slate-600);
+          line-height: 1.6;
+          margin-bottom: 1.5rem;
+        }
+
+        .error-message {
+          display: none;
+          background-color: #FEF2F2;
+          border: 1px solid #FCA5A5;
+          color: #991B1B;
+          padding: 1rem;
+          border-radius: var(--radius-sm);
+          margin-top: 1rem;
+          font-family: var(--font-body);
+          font-size: 0.95rem;
+          line-height: 1.5;
+        }
+
+        .error-message.active {
+          display: block;
+        }
+      </style>
+
+      <div class="container">
+        <div class="header">
+          <h2>Inicie Su Consulta</h2>
+          <p>Estamos a su disposición para analizar la situación económica y financiera de su empresa con rigor profesional.</p>
+        </div>
+
+        <div class="grid">
+          <div class="info-card">
+            <h3>Información de Contacto</h3>
+            <p>Canales directos para una atención personalizada y confidencial.</p>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </div>
+              <div class="contact-details">
+                <h4>Correo Electrónico</h4>
+                <a href="mailto:carlosruarias@gmail.com">carlosruarias@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+              </div>
+              <div class="contact-details">
+                <h4>Ubicación</h4>
+                <p>Argentina</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <form id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Nombre y Apellido *</label>
+                  <input type="text" id="name" name="name" required placeholder="Ej. Juan Pérez">
+                </div>
+                <div class="form-group">
+                  <label for="email">Correo Electrónico *</label>
+                  <input type="email" id="email" name="email" required placeholder="juan@empresa.com">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Teléfono / WhatsApp</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+54 9 ...">
+                </div>
+                <div class="form-group">
+                  <label for="service">Área de Interés</label>
+                  <select id="service" name="service">
+                    <option value="Diagnóstico Económico y Financiero">Diagnóstico Económico y Financiero</option>
+                    <option value="Gestión de Financiamiento Bancario y SGR">Gestión de Financiamiento Bancario y SGR</option>
+                    <option value="Reestructuración de Pasivos">Reestructuración de Pasivos</option>
+                    <option value="Valor de Empresas y Proyectos de Inversión">Valor de Empresas y Proyectos de Inversión</option>
